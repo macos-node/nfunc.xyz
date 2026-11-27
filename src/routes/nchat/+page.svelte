@@ -4,7 +4,7 @@
 	import KeyStore from '$lib/KeyStore.svelte';
 	import NostrRefs from '$lib/NostrRefs.svelte';
 
-	const version = '0.2.0';
+	const version = '0.2.1';
 	const repo = 'https://github.com/xjmzx/nchat';
 </script>
 
@@ -35,8 +35,7 @@
 		{version}
 		files={[
 			{ os: 'Apple', arch: 'aarch64', file: `nchat_${version}_aarch64.dmg` },
-			{ os: 'Linux', arch: 'amd64 .deb', file: `nchat_${version}_amd64.deb` },
-			{ os: 'Linux', arch: 'AppImage', file: `nchat_${version}_amd64.AppImage` },
+			{ os: 'Linux', arch: 'amd64', file: `nchat_${version}_amd64.deb` },
 			{ os: 'Windows', arch: 'x64', file: `nchat_${version}_x64-setup.exe` }
 		]}
 	/>

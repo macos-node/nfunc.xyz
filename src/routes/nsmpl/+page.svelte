@@ -5,7 +5,7 @@
 	import Kinds from '$lib/Kinds.svelte';
 	import NostrRefs from '$lib/NostrRefs.svelte';
 
-	const version = '0.5.1';
+	const version = '0.6.3';
 	const repo = 'https://github.com/xjmzx/nsmpl';
 </script>
 

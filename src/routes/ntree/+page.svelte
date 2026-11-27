@@ -5,7 +5,7 @@
 	import Kinds from '$lib/Kinds.svelte';
 	import NostrRefs from '$lib/NostrRefs.svelte';
 
-	const version = '0.3.5';
+	const version = '0.4.8';
 	const repo = 'https://github.com/xjmzx/ntree';
 </script>
 

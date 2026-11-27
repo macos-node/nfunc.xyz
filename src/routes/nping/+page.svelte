@@ -3,7 +3,7 @@
 	import Downloads from '$lib/Downloads.svelte';
 	import NostrRefs from '$lib/NostrRefs.svelte';
 
-	const version = '0.4.3';
+	const version = '0.4.5';
 	const repo = 'https://github.com/xjmzx/nping';
 </script>
 

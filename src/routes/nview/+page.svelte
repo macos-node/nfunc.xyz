@@ -4,7 +4,7 @@
 	import Kinds from '$lib/Kinds.svelte';
 	import NostrRefs from '$lib/NostrRefs.svelte';
 
-	const version = '0.1.0-beta.8';
+	const version = '0.1.0-beta.10';
 	const repo = 'https://github.com/xjmzx/nview';
 </script>
 

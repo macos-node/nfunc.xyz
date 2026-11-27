@@ -4,7 +4,7 @@
 	import Kinds from '$lib/Kinds.svelte';
 	import NostrRefs from '$lib/NostrRefs.svelte';
 
-	const version = '0.3.1';
+	const version = '0.3.8';
 	const repo = 'https://github.com/xjmzx/nplay';
 </script>
 
@@ -36,8 +36,7 @@
 		{version}
 		files={[
 			{ os: 'Apple', arch: 'aarch64', file: `nplay_${version}_aarch64.dmg` },
-			{ os: 'Linux', arch: 'amd64 .deb', file: `nplay_${version}_amd64.deb` },
-			{ os: 'Linux', arch: 'AppImage', file: `nplay_${version}_amd64.AppImage` },
+			{ os: 'Linux', arch: 'amd64', file: `nplay_${version}_amd64.deb` },
 			{ os: 'Windows', arch: 'x64', file: `nplay_${version}_x64-setup.exe` }
 		]}
 	/>

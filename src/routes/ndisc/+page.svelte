@@ -6,7 +6,7 @@
 	import NostrRefs from '$lib/NostrRefs.svelte';
 
 	// One place for the things that change with a release.
-	const version = '0.5.2';
+	const version = '0.10.6';
 	const repo = 'https://github.com/xjmzx/ndisc';
 </script>
 

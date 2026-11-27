@@ -5,7 +5,7 @@
 	import Kinds from '$lib/Kinds.svelte';
 	import NostrRefs from '$lib/NostrRefs.svelte';
 
-	const version = '0.2.0';
+	const version = '0.3.2';
 	const repo = 'https://github.com/macos-node/radio-scan';
 </script>
 
@@ -41,7 +41,8 @@
 		tag="ntune-v{version}"
 		files={[
 			{ os: 'Apple', arch: 'aarch64', file: `ntune_${version}_aarch64.dmg` },
-			{ os: 'Linux', arch: 'amd64', file: `ntune_${version}_amd64.deb` }
+			{ os: 'Linux', arch: 'amd64', file: `ntune_${version}_amd64.deb` },
+			{ os: 'Windows', arch: 'x64', file: `ntune_${version}_x64-setup.exe` }
 		]}
 	/>
 
